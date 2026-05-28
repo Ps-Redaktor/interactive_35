@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Safety First · E‑file Pedicure Protocol</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0b1e33;
+      --secondary: #475569;
+      --accent: #3b82f6;
+      --bg: #f4f6f9;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--bg);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--primary);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .memo-container {
+      background: var(--card-bg);
+      max-width: 1100px;
+      width: 100%;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      border-radius: 12px;
+    }
+
+    .protocol-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      min-width: 600px;
+    }
+
+    .protocol-table th,
+    .protocol-table td {
+      border: 1px solid var(--border);
+      padding: 14px 12px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    .protocol-table th {
+      background-color: #f8fafc;
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.85rem;
+      letter-spacing: -0.2px;
+    }
+
+    .protocol-table td {
+      color: var(--secondary);
+      line-height: 1.4;
+    }
+
+    .protocol-table tr:first-child th:first-child {
+      border-top-left-radius: 12px;
+    }
+    .protocol-table tr:first-child th:last-child {
+      border-top-right-radius: 12px;
+    }
+
+    .step-number {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .controls {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      justify-content: center;
+      padding-bottom: 20px;
+    }
+
+    .btn-download {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 10px 28px;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: inherit;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    }
+
+    .btn-download:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+      background: #0f2a46;
+    }
+
+    @media (max-width: 700px) {
+      .memo-container {
+        padding: 18px;
+      }
+      h1 {
+        font-size: 1.25rem;
+      }
+      .protocol-table th,
+      .protocol-table td {
+        padding: 10px 8px;
+        font-size: 0.8rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+      .controls {
+        display: none;
+      }
+      .memo-container {
+        box-shadow: none;
+        border: none;
+        padding: 10px;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="memo-container">
+  <header>
+    <h1>E‑file Pedicure · Step‑by‑Step Safety Protocol</h1>
+  </header>
+
+  <div class="table-wrapper">
+    <table class="protocol-table">
+      <thead>
+        <tr>
+          <th>Step</th>
+          <th>Tool</th>
+          <th>Speed (RPM)</th>
+          <th>Main Safety Rule</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="step-number">1. Opening</td>
+          <td>Pusher / Stick</td>
+          <td>0</td>
+          <td>Push the skin, do not press on the matrix</td>
+        </tr>
+        <tr>
+          <td class="step-number">2. Cleaning</td>
+          <td>Diamond flame</td>
+          <td>15,000 – 20,000</td>
+          <td>The bit lies parallel to the nail (work with the belly/cheek)</td>
+        </tr>
+        <tr>
+          <td class="step-number">3. Trimming</td>
+          <td>Diamond ball</td>
+          <td>5,000 – 10,000</td>
+          <td>Work with the equator, no pressure</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="controls">
+  <button class="btn-download" onclick="window.print();">
+    Download Memo (PDF)
+  </button>
+</div>
+
+</body>
+</html>
